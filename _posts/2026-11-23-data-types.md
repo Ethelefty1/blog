@@ -20,6 +20,7 @@ example: const myName = "Elijah"
 <br>
 <br>
 example: var myAge = 27
+<br>
 ##  Data types
 In javascript, data types classify what a variable can hold, which defines in what way the data will be stored
 <br>
@@ -27,7 +28,7 @@ In javascript, data types classify what a variable can hold, which defines in wh
 **Strings**: This data type always uses quotation marks and is best used for usernames, emails, and postal codes.
 <br>
 <br>
-Example: "Bacom egg and cheese"
+Example: "Bacon egg and cheese"
 <br> 
 <br>
 **Number**: no quotation marks and is a number(whole and decimal)
