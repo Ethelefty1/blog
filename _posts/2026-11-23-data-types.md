@@ -1,4 +1,15 @@
 # Variables and data type
-Data types are made to define a variables behaivor amd how they act. There are 3 different types of data types, let, var, amd const.Each one has its own meaning and uses.
+In order to make a variable, you have to declare it using let, const, or var. You must use **camelCasing** (first word lowercase and the rest of the words after uppercase). Each variable declarator has its own uses and times to use it.
 <br>
-let
+**let**: Use this when you expect the vakue to change. This is the usual way people declare a variable, and is the most common.
+<br>
+example: let myFood = "burger"
+<br>
+**const**: use this when you domt want the value to change. when you want it to be a set thing that will stay constant.
+<br>
+example: const myName = "Elijah"
+<br>
+**var**: older syntax to let. you should not use it because of difference of scopes.
+<br>
+example: var myAge = 27
+
