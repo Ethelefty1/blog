@@ -1,5 +1,5 @@
 # Variables and data type
-##Variable declaration
+## Variable declaration
 <br>
 In order to make a variable, you have to declare it using let, const, or var. You must use **camelCasing** (first word lowercase and the rest of the words after uppercase). Each variable declarator has its own uses and times to use it.
 <br>
