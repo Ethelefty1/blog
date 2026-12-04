@@ -1,4 +1,4 @@
- 
+i 
 ## Variable declaration
 <br>
 In order to make a variable, you have to declare it using let, const, or var. You must use **camelCasing** (first word lowercase and the rest of the words after uppercase). Each variable declarator has its own uses and times to use it.
@@ -68,7 +68,7 @@ Answer: string
 in javascript, there are two different values that symbolize nothing be being there.
 <br>
 <br>
-**null** the programmer specifically says nothing is there.
+**null**: the programmer specifically says nothing is there.
 <br>
 <br>
-**undefined** there was never a value there.
+**undefined*: there was never a value there.
