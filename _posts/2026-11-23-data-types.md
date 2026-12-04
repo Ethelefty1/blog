@@ -1,4 +1,4 @@
-i 
+
 ## Variable declaration
 <br>
 In order to make a variable, you have to declare it using let, const, or var. You must use **camelCasing** (first word lowercase and the rest of the words after uppercase). Each variable declarator has its own uses and times to use it.
@@ -20,6 +20,8 @@ example: const myName = "Elijah"
 <br>
 <br>
 example: var myAge = 27
+
+![The difference between let var and const](/blog/images/let.png "let,const,var")
 
 ## Data types
 In javascript, data types classify what a variable can hold, which defines in what way the data will be stored
@@ -72,3 +74,16 @@ in javascript, there are two different values that symbolize nothing be being th
 <br>
 <br>
 **undefined*: there was never a value there.
+<br>
+<br>
+![The difference between undefined and null](/blog/images/difference.png "undefined vs null")
+<br>
+## Checking data types
+<br>
+In order to check what type of value is in a variable, you can use **typeof**.
+<br>
+<br>
+console.log(typeof "Ham and Cheese") = string
+<br>
+<br>
+**Practice**
