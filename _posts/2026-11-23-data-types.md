@@ -63,7 +63,7 @@ Question: what is the data type of "false"?
 Answer: string
 <br>
 <br>
-##The difference between null and undefined
+## The difference between null and undefined
 in javascript, there are two different values that symbolize nothing be being there.
 <br>
 <br>
