@@ -21,7 +21,7 @@ example: const myName = "Elijah"
 <br>
 example: var myAge = 27
 <br>
-##  Data types
+## Data types
 In javascript, data types classify what a variable can hold, which defines in what way the data will be stored
 <br>
 <br>
