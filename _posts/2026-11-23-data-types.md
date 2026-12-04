@@ -45,7 +45,7 @@ examples: true, false
 A common error people make is thinking that having a number or true or false with quotation marks would be a number or a boolean, but that is nit the case. Any value no matter the content with quotation marks surrounding it is a string.
 <br>
 <br>
-### Practice
+**Practice**
 <br>
 <br>
 Question:What is the data type of "124"?
