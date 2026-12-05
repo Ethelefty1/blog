@@ -50,7 +50,6 @@ A common error people make is thinking that having a number or true or false wit
 <br>
 **Practice**
 <br>
-<br>
 Question:What is the data type of "124"?
 <br>
 Answer: A string, because of the quotation marks
