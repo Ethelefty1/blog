@@ -123,5 +123,7 @@ SCREAMING_SNAKE_CASE: use this for unchanging variables and all uppercase letter
 <br>
 <br>
 PascalCase: same thing as camelCasing but starts with a uppercase letter.
+<br>
+<br>
 ##Conclusion
 Understanding variables, data types, and naming conventions is the foundation of writing clean and bug-free JavaScript. By knowing when to use let versus const, recognizing how quotes change a value's data type, and following standard rules like camelCase, you can store and manage data effectively. Keep practicing with typeof and experimenting with different variables—mastering these basics will make learning more advanced JavaScript concepts much easier!
