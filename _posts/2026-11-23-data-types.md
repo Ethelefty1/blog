@@ -87,3 +87,41 @@ console.log(typeof "Ham and Cheese") = string
 <br>
 <br>
 **Practice**
+
+
+<br>
+<br>
+Question: What is typeof true?
+<br>
+<br>
+Answer: boolean
+<br>
+<br>
+Question: what is type of null
+<br>
+<br>
+Answer:object, this is what the type of null is.
+<br>
+<br>
+Question: what it typeof "36"?
+<br>
+<br>
+Answer: string, pay attention to the parentheses.
+<br>
+<br>
+## Variable casing
+Each syntax has different types of ways to format names of variables. Each one is used for different declarators.
+<br>
+<br>
+snake_case: this is normally used in python and is all lowecase with underscores between each word.
+<br>
+<br>
+camelCasing: this is the mosr common casing used in javascript and starts lowercase and has a uppercase for each new word.
+<br>
+<br>
+SCREAMING_SNAKE_CASE: use this for unchanging variables and all uppercase letters with a underscore between each word.
+<br>
+<br>
+PascalCase: same thing as camelCasing but starts with a uppercase letter.
+##Conclusion
+Understanding variables, data types, and naming conventions is the foundation of writing clean and bug-free JavaScript. By knowing when to use let versus const, recognizing how quotes change a value's data type, and following standard rules like camelCase, you can store and manage data effectively. Keep practicing with typeof and experimenting with different variables—mastering these basics will make learning more advanced JavaScript concepts much easier!
